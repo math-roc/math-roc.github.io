@@ -1,4 +1,4 @@
-# Peng-Cheng Hang — academic site (V1.21 trial)
+# Peng-Cheng Hang — academic site
 
 Open index.html locally; navigation links work without a server. MathJax loads from jsDelivr and requires internet.
 
