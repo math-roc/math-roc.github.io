@@ -1,34 +1,19 @@
 # Peng-Cheng Hang
 
-这是一个无需构建的静态网站。所有站内导航和本地资源均使用相对路径。
+本版本的样式、飞鹏图案、个人照片和脚本配置均已嵌入各页 HTML。
+解压后打开 `index.html` 即可预览。数学公式仍通过 jsDelivr 加载 MathJax 3，首次加载需联网。
+更新原仓库时，覆盖根目录中的五个 HTML 文件即可。首次部署还可一并上传 `.nojekyll` 和 `favicon.ico`。
+首屏背景色由 `--sky` 控制，内页背景色由各自的 `--bg` 控制。
 
-## 本地查看与上传
-
-解压后打开 `index.html`。包含数学公式的页面沿用 jsDelivr 上的 MathJax 3，首次加载时需要联网。
-英文首选 Times New Roman，汉字首选楷体。设备缺少相应字体时，浏览器会使用备用字体。
-新增中文时，可写成 `<span lang="zh-CN">中文</span>`。
-首屏背景色由 `cover.css` 中的 `--sky` 控制，四个内页的背景色由 `style.css` 中的 `--bg` 控制。
-
-将本目录中的文件直接放到原仓库的发布根目录，保留 `.nojekyll` 和整个 `assets/` 文件夹。
-请使用新版 `index.html` 和 `about.html`，并同时更新其余三个页面。
-预览用的单文件页面不需要上传。
-
-## 内容修改位置
+## 修改内容
 
 | 文件 | 内容 |
 | --- | --- |
-| `index.html` | 扉页姓名、题句和导航 |
-| `about.html` | 原首页的个人简介、教育经历、联系方式和学术资源 |
-| `research.html` | 研究方向、合作者、预印本、论文、基金、奖励及笔记 |
+| `index.html` | 首屏姓名、题句、导航与首屏样式，背景色由 `--sky` 控制 |
+| `about.html` | 个人简介、教育经历、联系方式和学术资源 |
+| `research.html` | 研究方向、合作者、预印本、论文、基金、奖励及笔记，页末含摘要开关脚本 |
 | `activities.html` | 会议、学术服务、报告及会员信息 |
 | `cute-math.html` | 研讨会简介、手册及日程表 |
-| `assets/cover.css` | 扉页配色、文字和布局 |
-| `assets/style.css` | 四个内页的共用样式，末尾为小屏布局 |
-| `assets/flight.svg` | 扉页飞鹏波纹图案 |
-| `assets/favicon.svg`、`favicon.ico` | 浏览器标签页图标及兼容版本 |
-| `assets/portrait.webp` | 照片 |
-| `assets/mathjax-config.js` | 数学公式的分隔符设置 |
-| `assets/abstracts.js` | 摘要的展开与收起 |
 
 ## 常见操作
 
